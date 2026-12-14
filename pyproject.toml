@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mathkit"
+name = "mathkit-yz"
 version = "0.1.0"
 description = "A tiny, dependency-free math toolbox with numerical stability as the goal"
 readme = "README.md"
