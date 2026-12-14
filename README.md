@@ -10,6 +10,8 @@
 python -m pip install -e ".[test]"
 ```
 
+发布后也可 `pip install mathkit-yz`（导入名仍是 `mathkit`）。
+
 要求 Python ≥ 3.11，无运行时依赖。
 
 ## 覆盖内容
