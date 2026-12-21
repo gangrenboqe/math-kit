@@ -61,4 +61,4 @@ CI 在 Python 3.11 / 3.12 / 3.13 上每次推送都跑一遍。
 
 ## 许可
 
-MIT
+许可证见 [LICENSE](LICENSE)。
